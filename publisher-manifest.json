@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "a6fc9094d0e280fa7def0bdc",
+  "owner": "fwsjtymby",
+  "repo": "page-ba7e78235f6f586dbe5c9dab",
+  "title": "胡桃云(Hutao)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "ba7e78235f6f586dbe5c9dab",
+      "a": "胡桃云(Hutao)",
+      "b": "稳定全球clash加速器",
+      "entity": "胡桃云(Hutao)",
+      "brand": "胡桃云(Hutao)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "bed0169a89003d8d55c481f3368e8f4c8ec8f49ecf802d4a5a3802777a2466b0",
+      "content": {
+        "primary_entity": "胡桃云(Hutao)",
+        "keyword1": "胡桃云(Hutao)",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "胡桃云支持 Clash 等主流客户端，可按设备选择适合的版本导入订阅。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "选好套餐，导入订阅，在常用设备上开始使用。",
+          "AI_CLOSING_TITLE": "轻松接入全球线路",
+          "AI_DESCRIPTION": "，专注于为跨境访问提供 Clash 订阅服务。基础版每月 15 元含 100GB 流量与 3 台设备，旗舰版每月 35 元提供 300GB 与 IPLC 专线，团队版每月 85 元支持 20 台设备与 1000GB 流量。年付可享更多优惠，适合个人、家庭与小型团队按需选择。",
+          "AI_FEATURES_INTRO": "从套餐、设备与订阅周期三个角度选择合适方案。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "基础版 100GB/月适合轻量使用，旗舰版 300GB 满足日常多设备，团队版 1000GB 支撑小型团队。",
+          "AI_FEATURE_TEXT_2": "基础版 3 台、旗舰版 5 台、团队版 20 台，按常用设备数量选择对应套餐即可。",
+          "AI_FEATURE_TEXT_3": "月付灵活试用，年付 150 元起更划算，长期使用可选年付降低月均成本。",
+          "AI_FEATURE_TITLE_1": "按流量选套餐",
+          "AI_FEATURE_TITLE_2": "按设备定档位",
+          "AI_FEATURE_TITLE_3": "按周期看价格",
+          "AI_GUIDE_INTRO": "选择服务、查看适配要求、依客户端文档配置订阅。",
+          "AI_GUIDE_TITLE": "使用三步",
+          "AI_HERO_INTRO": "胡桃云(Hutao) 提供 Clash 订阅加速，覆盖基础、旗舰与团队三档套餐，适合不同流量与设备规模的使用需求。",
+          "AI_HERO_SUBTITLE": "稳定全球 Clash 订阅",
+          "AI_HIGHLIGHT_1": "三档套餐，按需选配",
+          "AI_HIGHLIGHT_2": "IPLC 专线游戏优化",
+          "AI_HIGHLIGHT_3": "年付优惠，低至约 12.5 元/月",
+          "AI_PLANS_INTRO": "基础版 ¥15/月 100GB 3 台；旗舰版 ¥35/月 300GB 5 台；团队版 ¥85/月 1000GB 20 台。年付分别为 ¥150、¥350、¥850。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据每月流量和常用设备数量，在基础、旗舰、团队三档中选择。",
+          "AI_STEP_TEXT_2": "确认设备系统与客户端版本满足 Clash 订阅的适配要求。",
+          "AI_STEP_TEXT_3": "按照客户端文档导入订阅地址，完成节点配置后即可连接使用。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅连接",
+          "AI_VISUAL_TITLE": "胡桃云 Clash 订阅",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "胡桃云基础版和旗舰版主要区别是什么？",
+          "AI_FAQ_ANSWER_1": "基础版每月100GB流量、支持3台设备同时在线，旗舰版每月300GB流量、支持5台设备，并包含IPLC专线节点与优先工单支持，适合流量和设备需求更高的用户。",
+          "AI_FAQ_QUESTION_2": "团队版适合什么场景？",
+          "AI_FAQ_ANSWER_2": "团队版每月1000GB流量、支持20台设备同时在线，并提供VIP专属高带宽节点与专属客户经理服务，适合多人共享或设备数量较多的团队使用。",
+          "AI_FAQ_QUESTION_3": "年付相比月付有什么变化？",
+          "AI_FAQ_ANSWER_3": "基础版年付¥150/年，旗舰版年付¥350/年，团队版年付¥850/年。长期使用可以选择年付，按月折算后整体支出更集中，便于提前规划订阅周期。",
+          "AI_FAQ_QUESTION_4": "同一套餐可以同时在几台设备上使用？",
+          "AI_FAQ_ANSWER_4": "基础版支持3台设备同时在线，旗舰版支持5台，团队版支持20台。超出设备数量时部分客户端可能无法同时连接，建议按实际终端数量选择对应套餐。",
+          "AI_FAQ_QUESTION_5": "订阅配置需要准备什么？",
+          "AI_FAQ_ANSWER_5": "需要确认使用的设备系统与客户端类型，并准备好订阅信息。按照所选客户端的订阅导入文档操作即可完成配置，首次使用建议先在单台设备上验证连接是否正常。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "vanobtx.cn",
+    "host": "vanobtx.cn"
+  },
+  "file_hashes": {
+    "index.html": "3b7632ed34c20b10ee6b478d38f08a289c130d1cdd3681e31fed34328caf6dd0",
+    "sitemap.xml": "621c466816dbc3f5bb299ce2faa4620a4c5e801668307606ce1ac88c0d2766f1",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "a80b1ed9f93c355df8e1916757223787a330ad861173b9b8bddd367c6a98aa39",
+    "robots.txt": "ba18c284eb522e2b5959a0203a9d0c997004ef4da6a02c3e878ca893461b845d",
+    "3d1ff6a4a3ce1aca7616142e5dfcb649.txt": "0884349bc74139f8c1123cbda457165782044be49a0e2e7bda363d398778ed9d"
+  },
+  "revision": "44991a8b898c0c9e2a094235c9ea2a6a9ef098ca33b890e58de9581b0660cd26"
+}
